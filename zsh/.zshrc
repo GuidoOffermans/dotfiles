@@ -1,4 +1,3 @@
-[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 
 export PATH="$HOME/bin:$PATH"
 export PATH="$PATH:/Users/guidooffermans/.dotnet/tools"
@@ -6,12 +5,7 @@ export PATH="$HOME/.composer/vendor/bin:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$PATH:$HOME/go/bin:$HOME/Library/pnpm"
 
-if [[ -f "/opt/homebrew/bin/brew" ]]; then
-  eval "$(/opt/homebrew/bin/brew shellenv)"
-fi
-
 export EDITOR='nvim'
-export SHELL='/bin/zsh'
 
 export SSH_AUTH_SOCK=~/Library/Group\ Containers/2BUA8C4S2C.com.1password/t/agent.sock
 
@@ -54,14 +48,10 @@ bindkey '^[w' kill-region
 HISTSIZE=10000
 HISTFILE=~/.zsh_history
 SAVEHIST=$HISTSIZE
-HISTDUP=erase
 setopt appendhistory
 setopt sharehistory
 setopt hist_ignore_space
 setopt hist_ignore_all_dups
-setopt hist_save_no_dups
-setopt hist_ignore_dups
-setopt hist_find_no_dups
 
 # Completion styling
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
@@ -84,7 +74,7 @@ alias lt='ls --tree'
 alias lg='lazygit'
 
 alias findnm='find . -name "node_modules" -type d -prune -print | xargs du -chs'
-alias deletenm='find . -name 'node_modules' -type d -prune -print -exec trash-put '{}' \;'
+alias deletenm='find . -name node_modules -type d -prune -print -exec trash {} +'
 
 alias vim=nvim
 

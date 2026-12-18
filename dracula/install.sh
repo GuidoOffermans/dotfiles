@@ -34,21 +34,11 @@ for f in "$t"/ghostty/*; do
 done
 echo "  ghostty/themes"
 
-# Alacritty
-mkdir -p "$repo/alacritty/themes"
-cp "$t"/alacritty/themes/*.toml "$repo/alacritty/themes/"
-echo "  alacritty/themes"
-
 # Neovim: vim colorschemes plus their autoload helpers (lightline, airline)
 mkdir -p "$repo/nvim/colors" "$repo/nvim/autoload"
 cp "$t"/vim/colors/*.vim "$repo/nvim/colors/"
 cp -R "$t"/vim/autoload/. "$repo/nvim/autoload/"
 echo "  nvim/colors, nvim/autoload"
-
-# Doom Emacs
-mkdir -p "$repo/doom/themes"
-cp "$t"/emacs/*-theme.el "$repo/doom/themes/"
-echo "  doom/themes"
 
 # Zed
 mkdir -p "$repo/zed/themes"

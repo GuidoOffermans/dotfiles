@@ -1,6 +1,9 @@
 require("nvim-autopairs").setup { map_cr = false } -- <CR> is mapped in lsp.lua to also accept completions
 
--- vim-tmux-navigator maps <C-h/j/k/l> itself; outside tmux they just move between splits
+-- <C-h/j/k/l> move between splits
+for key, dir in pairs { h = "left", j = "down", k = "up", l = "right" } do
+  vim.keymap.set("n", "<C-" .. key .. ">", "<C-w>" .. key, { desc = "Go to " .. dir .. " window" })
+end
 
 -- oil: edit directories like buffers, also replaces netrw (`nvim .`, `:e dir`)
 require("oil").setup {

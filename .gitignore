@@ -6,8 +6,6 @@ __pycache__
 # Drop the zip in dracula/ and run dracula/install.sh to sort it into these.
 dracula/*.zip
 ghostty/themes/dracula-pro*
-alacritty/themes/dracula-pro*
 nvim/colors/dracula-pro*
 nvim/autoload/
-doom/themes/dracula-pro*
 zed/themes/dracula-pro*

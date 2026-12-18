@@ -19,7 +19,6 @@ export SSH_AUTH_SOCK=~/Library/Group\ Containers/2BUA8C4S2C.com.1password/t/agen
   [ -s "/opt/homebrew/opt/nvm/nvm.sh" ] && \. "/opt/homebrew/opt/nvm/nvm.sh"  # This loads nvm
   [ -s "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm" ] && \. "/opt/homebrew/opt/nvm/etc/bash_completion.d/nvm"  # This loads nvm bash_completion
 
-
 # Set the directory we want to store zinit and plugins
 ZINIT_HOME="${XDG_DATA_HOME:-${HOME}/.local/share}/zinit/zinit.git"
 
@@ -70,7 +69,6 @@ zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
 zstyle ':completion:*' menu yes
 zstyle ':fzf-tab:complete:cd:*' fzf-preview 'ls --color $realpath'
 zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'ls --color $realpath'
-zstyle ':fzf-tab:*' fzf-command ftb-tmux-popup
 
 # Aliases
 alias gco='git checkout'
@@ -85,16 +83,10 @@ alias lt='ls --tree'
 
 alias lg='lazygit'
 
-alias t='tmuxinator'
-alias monstera='tmuxinator start monstera'
-alias stopmonstera='tmuxinator stop monstera'
-
 alias findnm='find . -name "node_modules" -type d -prune -print | xargs du -chs'
 alias deletenm='find . -name 'node_modules' -type d -prune -print -exec trash-put '{}' \;'
 
 alias vim=nvim
-
-
 
 # zsh parameter completion for the dotnet CLI
 
@@ -114,23 +106,6 @@ _dotnet_zsh_complete()
 }
 
 compdef _dotnet_zsh_complete dotnet
-
-function sesh-sessions() {
-  {
-    exec </dev/tty
-    exec <&1
-    local session
-    session=$(sesh list -t -c | fzf --height 40% --reverse --border-label ' sesh ' --border --prompt '⚡  ')
-    zle reset-prompt > /dev/null 2>&1 || true
-    [[ -z "$session" ]] && return
-    sesh connect $session
-  }
-}
-
-zle     -N             sesh-sessions
-bindkey -M emacs '\es' sesh-sessions
-bindkey -M vicmd '\es' sesh-sessions
-bindkey -M viins '\es' sesh-sessions
 
 # devvm VMs don't know Ghostty's terminal type (xterm-ghostty), so clear, less
 # and TUIs fail there. Run this in a project folder to copy Ghostty's own

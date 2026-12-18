@@ -22,7 +22,6 @@ vim.pack.add {
   gh "folke/which-key.nvim",
   gh "lewis6991/gitsigns.nvim",
   gh "windwp/nvim-autopairs",
-  gh "christoomey/vim-tmux-navigator",
   gh "stevearc/oil.nvim",
   { src = gh "nvim-treesitter/nvim-treesitter", version = "main" },
   gh "mason-org/mason.nvim",

@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "buffer_font_family": "JetBrainsMono Nerd Font",
   "cli_default_open_behavior": "existing_window",
   "outline_panel": {
     "dock": "left"
@@ -32,14 +33,13 @@
   },
   "icon_theme": {
     "mode": "dark",
-    "light": "Flow Dim",
-    "dark": "Flow Dim"
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
   },
   "base_keymap": "JetBrains",
 
-  "Buffer Font Family": "JetBrainsMono Nerd Font",
   "ui_font_size": 18,
-  "buffer_font_size": 16.0,
+  "buffer_font_size": 18.0,
   "autosave": {
     "after_delay": {
       "milliseconds": 1000,
@@ -112,5 +112,13 @@
         // ]
       },
     },
+  },
+  "context_servers": {
+    "solidcraft": {
+      "args": [
+        "mcp"
+      ],
+      "command": "/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli"
+    }
   },
 }

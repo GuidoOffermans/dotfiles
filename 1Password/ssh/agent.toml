@@ -8,3 +8,23 @@ vault = "Private"
 [[ssh-keys]]
 item = "sol-ops Claude Code (VM + Proxmox)"
 vault = "Private"
+
+[[ssh-keys]]
+item = "id_ed25519"
+vault = "Private"
+
+[[ssh-keys]]
+item = "id_rsa"
+vault = "Private"
+
+[[ssh-keys]]
+item = "pothos-cloud"
+vault = "Private"
+
+[[ssh-keys]]
+vault = "Coding"
+
+[[ssh-keys]]
+# Krystal hosting
+item = "52alufpcmtu5e4nnez7nielcfy"
+vault = "slothies"

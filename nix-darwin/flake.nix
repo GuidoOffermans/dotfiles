@@ -17,10 +17,8 @@
       configuration =
         { pkgs, ... }:
         {
-          environment.systemPackages = [
-            pkgs.vim
-            pkgs.neovim
-          ];
+          # vim ships with macOS; neovim comes from the Brewfile
+          environment.systemPackages = [ ];
 
           nix = {
             settings = {

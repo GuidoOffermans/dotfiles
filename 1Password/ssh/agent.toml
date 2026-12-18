@@ -1,2 +1,10 @@
 [[ssh-keys]]
 vault = "Monstera-lab"
+
+[[ssh-keys]]
+item = "sol-ops admin (VM + Proxmox)"
+vault = "Private"
+
+[[ssh-keys]]
+item = "sol-ops Claude Code (VM + Proxmox)"
+vault = "Private"

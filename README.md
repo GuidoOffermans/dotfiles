@@ -6,7 +6,7 @@ Symlinked into place with [GNU Stow](https://www.gnu.org/software/stow/).
 
 | Dir | Target |
 |---|---|
-| `bash`, `ohmyposh`, `zsh` | `~` |
+| `ohmyposh`, `zsh` | `~` |
 | every other top-level dir (`nvim`, `ghostty`, `zed`, ...) | `~/.config/<dir>` |
 | `windows` | Windows setup from Git Bash, see [windows/README.md](windows/README.md) |
 

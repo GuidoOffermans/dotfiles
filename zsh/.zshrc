@@ -131,3 +131,6 @@ eval "$(devbox global shellenv)"
 export SOPS_AGE_KEY_FILE=~/.config/sops/age/keys.txt
 export PATH="/opt/homebrew/opt/llvm/bin:$PATH"
 export PATH="/Users/guidooffermans/Games/Odin:$PATH"
+
+# direnv (per-project dev shells)
+eval "$(direnv hook zsh)"

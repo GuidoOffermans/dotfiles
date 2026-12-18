@@ -9,3 +9,6 @@ ghostty/themes/dracula-pro*
 nvim/colors/dracula-pro*
 nvim/autoload/
 zed/themes/dracula-pro*
+
+# Rewritten by every `brew bundle`
+Brewfile.lock.json

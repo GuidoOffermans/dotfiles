@@ -16,7 +16,6 @@ vim.api.nvim_create_autocmd("PackChanged", {
 })
 
 vim.pack.add {
-  { src = gh "ember-theme/nvim", name = "ember" },
   gh "nvim-tree/nvim-web-devicons",
   gh "folke/snacks.nvim",
   gh "folke/which-key.nvim",

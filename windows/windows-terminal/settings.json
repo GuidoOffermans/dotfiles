@@ -281,31 +281,6 @@
             }
         ]
     },
-    "schemes": 
-    [
-        {
-            "background": "#242320",
-            "black": "#1C1B19",
-            "blue": "#7890A0",
-            "brightBlack": "#1C1B19",
-            "brightBlue": "#7890A0",
-            "brightCyan": "#80A090",
-            "brightGreen": "#8A9868",
-            "brightPurple": "#B07878",
-            "brightRed": "#E08060",
-            "brightWhite": "#D8D0C0",
-            "brightYellow": "#C8B468",
-            "cursorColor": "#E08060",
-            "cyan": "#80A090",
-            "foreground": "#D8D0C0",
-            "green": "#8A9868",
-            "name": "Ember Soft",
-            "purple": "#B07878",
-            "red": "#E08060",
-            "selectionBackground": "#3A3836",
-            "white": "#D8D0C0",
-            "yellow": "#C8B468"
-        }
-    ],
+    "schemes": [],
     "themes": []
 }

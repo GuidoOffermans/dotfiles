@@ -1,9 +1,5 @@
 {
   "plugins": {
-    "ember": {
-      "rev": "6f8ca3d0f228fbd61e5aeeb5c68343c410720873",
-      "src": "https://github.com/ember-theme/nvim"
-    },
     "gitsigns.nvim": {
       "rev": "851a051e2bd2caba97e23314c68d69f1b1cf5d19",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
